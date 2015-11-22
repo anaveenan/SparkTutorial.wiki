@@ -5,3 +5,6 @@
      `name :="lab5"`    
      `version := "1.0"`    
      `scalaVersion := "2.10.4"`     
+     `session save`    
+     `exit`     
+4. Once you exit a basic build.sbt file along 
