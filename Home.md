@@ -56,5 +56,12 @@ sbt package
 First install the Scala plugin      
 1. Start IntelliJ    
 2. Go to Preferences -> Plugins    
-3. Search for "Scala". Install and enable the plugin    
-Create a new project in IntelliJ   
+3. Search for "Scala". Install and enable the plugin.Restart IntelliJ    
+Create a new project in IntelliJ     
+1. Select "Create New Project"    
+2. Select "Scala" and "SBT" as the project type         
+3. Enter a project name "Lab2" and project location    
+4. Set SDK to 1.8, SBT to 0.13.8, scala 2.11.7 - All to the latest version    
+5. Check "Use auto-imports" and "create directories for empty content roots automatically"    
+6. Uncheck "Download sources and docs" and "Download SBT sources and docs"     
+7. Click Finish    
