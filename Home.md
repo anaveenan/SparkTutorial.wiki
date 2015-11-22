@@ -52,7 +52,7 @@ sbt package
 /Users/narjunan/Downloads/spark-1.5.2/bin/spark-submit --class "labs.Lab1" --master local[3] /Users/narjunan/scala_project/lab1/target/scala-2.10/lab5_2.10-1.0.jar
 ```
 
-#####1) Creating a spark app using IntelliJ     
+#####2) Creating a spark app using IntelliJ     
 First install the Scala plugin      
 1. Start IntelliJ    
 2. Go to Preferences -> Plugins    
@@ -64,4 +64,4 @@ Create a new project in IntelliJ
 4. Set SDK to 1.8, SBT to 0.13.8, scala 2.11.7 - All to the latest version    
 5. Check "Use auto-imports" and "create directories for empty content roots automatically"    
 6. Uncheck "Download sources and docs" and "Download SBT sources and docs"     
-7. Click Finish    
+7. Click Finish(This may take few minutes)    
