@@ -65,3 +65,11 @@ Create a new project in IntelliJ
 5. Check "Use auto-imports" and "create directories for empty content roots automatically"    
 6. Uncheck "Download sources and docs" and "Download SBT sources and docs"     
 7. Click Finish(This may take few minutes)    
+8. Open built.sbt and copy paste the below code    
+'''
+val sparkVersion = "1.5.1"
+
+libraryDependencies ++= Seq("org.apache.spark"%% "spark-core" % sparkVersion)
+'''
+9. create new package and add a new file     
+10. From "Build" menu, select "make project"
